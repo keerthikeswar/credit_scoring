@@ -1,0 +1,15 @@
+[
+  "age",
+  "income",
+  "debt",
+  "credit_cards",
+  "payment_history",
+  "credit_utilization",
+  "loan_amount",
+  "employment_length",
+  "savings",
+  "debt_to_income_ratio",
+  "credit_utilization_ratio",
+  "loan_to_income_ratio",
+  "savings_ratio"
+]
